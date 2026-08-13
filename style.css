@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:#292443;
+}
+body{
+background-color: #fff;
+    font-family: "Lato", sans-serif ;
+    color:#3f3f3f;;
+}
+.navbar{
+    margin-top: 50px;
+display: flex;
+justify-content: space-around;
+align-items: 12px 33px;
+align-items: center;
+
+}
+.navbar .navbaritems{
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+    align-items: center;
+   
+}
+.navbaritems a{
+text-decoration: none;
+ color:#292443;
+ font-weight: bold;
+
+}
+.navbarbtn{
+    border: 1px solid #292443;
+    padding: 9px 22px;
+    border-radius: 33px;
+}
+.navbarbtn:hover{
+    background-color: #292443;
+    color: white;
+}
+.page1heading .design{
+    margin-top: 40px;
+    text-align: center;
+    color: #292443;
+    font-size: 30px;
+}
+
+.page1heading p{
+    font-size:22px;
+    padding: 10px;
+}
+.page1img{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+ padding: 60px;
+
+}
+
+ .page1img .img1{
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    transition:trnsform1.2s;
+margin-top: 10px;
+
+}
+.img1 img{
+border-radius: 8px;
+width: 350px;
+padding: 12px;
+border-radius: 15px;
+}
+
+.img1 h3{
+
+padding: 6px;
+}
+.img1 p{
+
+    padding: 8px;
+    }
+.img1:hover{
+    transform: scale(1.1);
+}
+
+.omidhead{
+    margin-top: 100px;
+    text-align: center;
+}
+.omidhead h1{
+font-size: 50px;
+color:#292443;
+}
+.omidhead p{
+    padding: 15px;
+
+ color: #3f3f3f;
+}
+.butcontainer{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding: 15px;
+}
+.butcontainer .smallbtn{
+    background-color: white;
+    border-radius: 20px;
+    padding:9px 22px;
+    background-color: rgb(167, 127, 203);
+}
+.butcontainer .middlebtn{
+    border: 1px solid black;
+    color: gray;
+    background-color: white;
+    border-radius: 20px;
+    padding:9px 25px;
+}
+.middlebtn:hover{
+  color:black;
+    cursor: pointer;
+}
+
+.butcontainer .bigbtn{
+    border: 1px solid black;
+    color: gray;
+    background-color: white;
+    border-radius: 20px;
+    padding:9px 25px;
+}
+.bigbtn:hover{
+  color:black;
+    cursor: pointer;
+}
+.butcontainer .largebtn{
+    border: 1px solid black;
+    color: gray;
+    background-color: white;
+    border-radius: 20px;
+    padding:9px 25px;
+}
+.largebtn:hover{
+  color:black;
+    cursor: pointer;
+}
+
+.page2{
+    display: flex;
+    margin-top: 50px;
+    gap: 1rem;
+ flex-wrap: wrap;
+   margin-left: 75px;
+  
+}
+.card1{
+   width: 360px;
+    border-radius: 8px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+    padding: 10px;
+  
+}
+.card1 img{
+    width:100%;
+   border-radius: 15px;
+   transition: transform 0.3s;
+}
+.card1 img:hover{
+    transform: scale(1.08);
+}
+.card1 h3{
+   color: #292443;
+}
+.card1 p{
+    color: #666;
+}
+
+footer{
+    margin-top: 80px;
+    background-color: #232831;
+    font-family: Arial, sans-serif;
+ 
+}
+.foot{
+    text-align: center;
+    padding: 12px;
+}
+
+.foot h2{
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #bdbaba;
+  
+}
+.foot .footform{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 33px;
+}
+.foot .formbtn{
+    padding: 9px 22px;
+    border-radius: 33px;
+    background-color: gold;
+    color: white;
+    text-decoration: none;
+}
+#name{
+    border-radius: 8px;
+    padding: 10px;
+}
+#email{
+    border-radius: 8px;
+    padding: 10px;
+}
+.foot p{
+    color: gray;
+    padding: 10px;
+}
+.line{
+    border: none;
+    border-top: 1px solid #4a4a44;
+    width: 80%;
+    margin: 40px auto;
+}
+
+.footcontent{
+    display: flex;
+    justify-content:center;
+    gap: 3rem;
+}
+
+.footinfo{
+   
+ text-align: left;
+}
+.footinfo h3{
+color:lightgray;
+margin-left: 6px;
+}
+
+.footinfo p{
+    padding: 5px;
+  
+}
+
+.footinfo a{
+    color:#bdbaba;
+    text-decoration: none;
+
+}
+.footinfo a:hover{
+    color:#fff;
+}
+.end{
+    color: #bdbaba;
+    margin-top: 70px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
