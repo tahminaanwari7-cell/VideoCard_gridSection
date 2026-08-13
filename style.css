@@ -259,7 +259,603 @@ margin-left: 6px;
     text-align: center;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #292443;
+}
 
+body {
+    background-color: #fff;
+    font-family: "Lato", sans-serif;
+    color: #3f3f3f;
+    overflow-x: hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .navbaritems {
+    display: flex;
+    gap: 2rem;
+    list-style-type: none;
+    align-items: center;
+}
+
+.navbaritems a {
+    text-decoration: none;
+    color: #292443;
+    font-weight: bold;
+}
+
+.navbarbtn {
+    border: 1px solid #292443;
+    padding: 9px 22px;
+    border-radius: 33px;
+}
+
+.navbarbtn:hover {
+    background-color: #292443;
+    color: white;
+}
+
+/* =========================
+   PAGE 1 HEADING
+========================= */
+
+.page1heading {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.page1heading .design {
+    margin-top: 40px;
+    text-align: center;
+    color: #292443;
+    font-size: 30px;
+}
+
+.page1heading p {
+    font-size: 22px;
+    padding: 10px;
+}
+
+/* =========================
+   PAGE 1 IMAGES
+========================= */
+
+.page1img {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+
+    padding: 60px 30px;
+}
+
+.page1img .img1 {
+    width: 100%;
+    border-radius: 8px;
+
+    box-shadow:
+        rgba(0, 0, 0, 0.16) 0px 3px 6px,
+        rgba(0, 0, 0, 0.23) 0px 3px 6px;
+
+    transition: transform 0.3s ease;
+    margin-top: 10px;
+
+    overflow: hidden;
+}
+
+.img1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.img1 h3 {
+    padding: 6px 12px;
+}
+
+.img1 p {
+    padding: 8px 12px 15px;
+}
+
+.img1:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   PAGE 2 HEADING
+========================= */
+
+.omidhead {
+    margin-top: 60px;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.omidhead h1 {
+    font-size: 50px;
+    color: #292443;
+}
+
+.omidhead p {
+    padding: 15px;
+    color: #3f3f3f;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.butcontainer {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 15px 20px;
+}
+
+.butcontainer .smallbtn,
+.butcontainer .middlebtn,
+.butcontainer .bigbtn,
+.butcontainer .largebtn {
+    border-radius: 20px;
+    padding: 9px 22px;
+    cursor: pointer;
+}
+
+.butcontainer .smallbtn {
+    background-color: rgb(167, 127, 203);
+    color: white;
+    border: 1px solid rgb(167, 127, 203);
+}
+
+.butcontainer .middlebtn,
+.butcontainer .bigbtn,
+.butcontainer .largebtn {
+    border: 1px solid black;
+    color: gray;
+    background-color: white;
+}
+
+.middlebtn:hover,
+.bigbtn:hover,
+.largebtn:hover {
+    color: black;
+    cursor: pointer;
+}
+
+/* =========================
+   PAGE 2 CARDS
+========================= */
+
+.page2 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding: 0 30px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card1 {
+    width: 100%;
+    border-radius: 8px;
+
+    box-shadow:
+        rgba(0, 0, 0, 0.16) 0px 3px 6px,
+        rgba(0, 0, 0, 0.23) 0px 3px 6px;
+
+    padding: 10px;
+    overflow: hidden;
+}
+
+.card1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card1 img:hover {
+    transform: scale(1.05);
+}
+
+.card1 h3 {
+    color: #292443;
+    padding-top: 8px;
+}
+
+.card1 p {
+    color: #666;
+    padding-top: 5px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    margin-top: 80px;
+    background-color: #232831;
+    font-family: Arial, sans-serif;
+}
+
+.foot {
+    text-align: center;
+    padding: 12px 20px;
+}
+
+.foot h2 {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #bdbaba;
+}
+
+.foot .footform {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5px;
+    border-radius: 33px;
+}
+
+.foot .formbtn {
+    padding: 9px 22px;
+    border-radius: 33px;
+    background-color: gold;
+    color: white;
+    text-decoration: none;
+}
+
+#name,
+#email {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    max-width: 100%;
+}
+
+.foot p {
+    color: gray;
+    padding: 10px;
+}
+
+.line {
+    border: none;
+    border-top: 1px solid #4a4a44;
+    width: 80%;
+    margin: 40px auto;
+}
+
+.footcontent {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.footinfo {
+    text-align: left;
+    min-width: 150px;
+}
+
+.footinfo h3 {
+    color: lightgray;
+    margin-left: 6px;
+}
+
+.footinfo p {
+    padding: 5px;
+}
+
+.footinfo a {
+    color: #bdbaba;
+    text-decoration: none;
+}
+
+.footinfo a:hover {
+    color: #fff;
+}
+
+.end {
+    color: #bdbaba;
+    margin-top: 70px;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .navbar .navbaritems {
+        gap: 1.2rem;
+    }
+
+    .page1img {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 50px 25px;
+    }
+
+    .page2 {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 25px;
+    }
+
+    .omidhead h1 {
+        font-size: 42px;
+    }
+
+    .footcontent {
+        gap: 2rem;
+    }
+}
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- NAVBAR ---------- */
+
+    .navbar {
+        margin-top: 25px;
+        padding: 0 18px;
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar .navbaritems {
+        width: 100%;
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+
+    .navbaritems a {
+        font-size: 14px;
+    }
+
+    .navbarbtn {
+        padding: 8px 18px;
+    }
+
+    /* ---------- PAGE 1 HEADING ---------- */
+
+    .page1heading {
+        padding: 0 15px;
+    }
+
+    .page1heading .design {
+        margin-top: 30px;
+        font-size: 25px;
+    }
+
+    .page1heading p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    /* ---------- PAGE 1 CARDS ---------- */
+
+    .page1img {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 30px 20px;
+    }
+
+    .page1img .img1 {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .img1 img {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .img1:hover {
+        transform: none;
+    }
+
+    /* ---------- SECOND HEADING ---------- */
+
+    .omidhead {
+        margin-top: 40px;
+        padding: 0 15px;
+    }
+
+    .omidhead h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .omidhead p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    /* ---------- BUTTONS ---------- */
+
+    .butcontainer {
+        gap: 10px;
+        padding: 10px 15px;
+    }
+
+    .butcontainer .smallbtn,
+    .butcontainer .middlebtn,
+    .butcontainer .bigbtn,
+    .butcontainer .largebtn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    /* ---------- PAGE 2 ---------- */
+
+    .page2 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+
+    .card1 {
+        width: 100%;
+    }
+
+    .card1 img:hover {
+        transform: none;
+    }
+
+    /* ---------- FOOTER ---------- */
+
+    footer {
+        margin-top: 50px;
+    }
+
+    .foot {
+        padding: 10px 15px;
+    }
+
+    .foot h2 {
+        font-size: 22px;
+        margin-top: 20px;
+        padding: 15px 5px;
+    }
+
+    .foot .footform {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    #name,
+    #email {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .foot .formbtn {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .line {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .footcontent {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footinfo {
+        text-align: center;
+        width: 100%;
+    }
+
+    .footinfo h3 {
+        margin-left: 0;
+    }
+
+    .end {
+        margin-top: 40px;
+        font-size: 14px;
+        padding: 0 10px 20px;
+    }
+}
+
+/* ==================================================
+   VERY SMALL PHONES
+================================================== */
+
+@media (max-width: 380px) {
+
+    .navbar {
+        padding: 0 12px;
+    }
+
+    .navbar .navbaritems {
+        gap: 10px;
+    }
+
+    .navbaritems a {
+        font-size: 13px;
+    }
+
+    .page1heading .design {
+        font-size: 22px;
+    }
+
+    .page1heading p {
+        font-size: 15px;
+    }
+
+    .omidhead h1 {
+        font-size: 28px;
+    }
+
+    .butcontainer {
+        gap: 8px;
+    }
+
+    .butcontainer .smallbtn,
+    .butcontainer .middlebtn,
+    .butcontainer .bigbtn,
+    .butcontainer .largebtn {
+        font-size: 13px;
+        padding: 7px 13px;
+    }
+
+    .page1img,
+    .page2 {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
 
 
 
